@@ -1,0 +1,20 @@
+{
+  "name": "unicodedataplus",
+  "package": "unicodedataplus",
+  "version": "1.0.0",
+  "title": "مكتبة unicodedataplus للغة APL",
+  "description": "مكتبة unicodedataplus للغة APL. كلمات عربية للغة APL تلف حزمة unicodedataplus.",
+  "entry": "unicodedataplus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "unicodedataplus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "unicodedataplus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-unicodedataplus"
+}
